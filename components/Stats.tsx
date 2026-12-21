@@ -29,7 +29,8 @@ export default function Stats() {
           {stats.map((stat, index) => (
             <div 
               key={index} 
-              className="text-center glass p-6 rounded-2xl hover:bg-white/10 transition-all"
+              className="text-center glass p-6 rounded-2xl hover:bg-white/10 transition-all scroll-animate-scale"
+              style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="text-3xl md:text-5xl font-bold text-white mb-2">
                 {stat.number}

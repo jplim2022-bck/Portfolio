@@ -49,7 +49,7 @@ export default function Skills() {
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="mb-8 md:mb-20">
+        <div className="mb-8 md:mb-20 scroll-animate">
           <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             WHAT I CAN BUILD WITH YOU
           </p>
@@ -59,7 +59,7 @@ export default function Skills() {
           <div className="w-20 h-1 bg-white"></div>
         </div>
 
-        <div className="mb-8 md:mb-16 max-w-2xl">
+        <div className="mb-8 md:mb-16 max-w-2xl scroll-animate">
           <p className="text-gray-300 text-sm md:text-lg leading-relaxed">
             From an early idea to a complete digital product, I create solutions shaped
             around the problem—not a generic template.
@@ -70,7 +70,8 @@ export default function Skills() {
           {services.map((service, index) => (
             <div
               key={index}
-              className="glass p-5 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer"
+              className="glass p-5 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group cursor-pointer scroll-animate"
+              style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="mb-4 md:mb-6 text-white group-hover:text-gray-300 transition-colors">
                 {service.icon}

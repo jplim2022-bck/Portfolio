@@ -31,7 +31,7 @@ export default function Contact() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 md:gap-16">
-          <div className="space-y-6 md:space-y-12">
+          <div className="space-y-6 md:space-y-12 scroll-animate-left">
             <div>
               <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
                 GET IN TOUCH
@@ -160,7 +160,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="glass p-6 md:p-8 rounded-2xl border border-white/10">
+          <div className="glass p-6 md:p-8 rounded-2xl border border-white/10 scroll-animate-right">
             <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
               <div>
                 <label

@@ -61,7 +61,7 @@ export default function WhyChooseMe() {
       <div className="absolute top-0 left-1/2 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="text-center mb-12 md:mb-20">
+        <div className="text-center mb-12 md:mb-20 scroll-animate">
           <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             WHY WORK WITH ME
           </p>
@@ -78,7 +78,8 @@ export default function WhyChooseMe() {
           {benefits.map((benefit, index) => (
             <div
               key={index}
-              className="glass p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group"
+              className="glass p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group scroll-animate"
+              style={{ transitionDelay: `${index * 100}ms` }}
             >
               <div className="text-white mb-4 group-hover:scale-110 transition-transform">
                 {benefit.icon}
@@ -94,7 +95,7 @@ export default function WhyChooseMe() {
         </div>
 
         {/* CTA Section */}
-        <div className="mt-12 md:mt-20 text-center">
+        <div className="mt-12 md:mt-20 text-center scroll-animate">
           <div className="glass p-8 md:p-12 rounded-2xl max-w-3xl mx-auto">
             <h3 className="text-2xl md:text-4xl font-bold text-white mb-4">
               Ready to Work Together?

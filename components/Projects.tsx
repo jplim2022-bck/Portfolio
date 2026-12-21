@@ -38,7 +38,7 @@ export default function Projects() {
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="mb-8 md:mb-20">
+        <div className="mb-8 md:mb-20 scroll-animate">
           <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             MY WORK
           </p>
@@ -48,7 +48,7 @@ export default function Projects() {
           <div className="w-20 h-1 bg-white"></div>
         </div>
 
-        <div className="mb-8 md:mb-16 max-w-2xl">
+        <div className="mb-8 md:mb-16 max-w-2xl scroll-animate">
           <p className="text-gray-300 text-sm md:text-lg leading-relaxed">
             A showcase of my recent work in AI-assisted development and application design.
           </p>
@@ -58,7 +58,8 @@ export default function Projects() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className="glass p-6 md:p-12 rounded-2xl hover:bg-white/10 transition-all duration-300 group"
+              className="glass p-6 md:p-12 rounded-2xl hover:bg-white/10 transition-all duration-300 group scroll-animate"
+              style={{ transitionDelay: `${index * 150}ms` }}
             >
               <div className="flex flex-col gap-6 md:gap-8">
                 {/* Project Info */}
