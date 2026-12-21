@@ -57,18 +57,18 @@ export default function WhyChooseMe() {
   ];
 
   return (
-    <section className="py-12 md:py-32 bg-black relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+    <section className="py-12 md:py-32 bg-theme relative overflow-hidden">
+      <div className="absolute top-0 left-1/2 w-96 h-96 bg-theme-glow rounded-full blur-3xl"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-12 md:mb-20 scroll-animate">
-          <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
+          <p className="text-theme-muted text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             WHY WORK WITH ME
           </p>
-          <h2 className="text-3xl md:text-6xl font-bold text-white mb-4 md:mb-6">
+          <h2 className="text-3xl md:text-6xl font-bold text-theme mb-4 md:mb-6">
             Your Reliable Remote Partner
           </h2>
-          <p className="text-gray-300 text-sm md:text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-theme-secondary text-sm md:text-lg max-w-2xl mx-auto leading-relaxed">
             Combining years of experience with cutting-edge AI tools to deliver exceptional 
             virtual assistance and business operations support
           </p>
@@ -78,16 +78,16 @@ export default function WhyChooseMe() {
           {benefits.map((benefit, index) => (
             <div
               key={index}
-              className="glass p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group scroll-animate"
+              className="glass p-6 md:p-8 rounded-2xl transition-all duration-300 group scroll-animate"
               style={{ transitionDelay: `${index * 100}ms` }}
             >
-              <div className="text-white mb-4 group-hover:scale-110 transition-transform">
+              <div className="text-theme mb-4 group-hover:scale-110 transition-transform">
                 {benefit.icon}
               </div>
-              <h3 className="text-lg md:text-xl font-bold text-white mb-3">
+              <h3 className="text-lg md:text-xl font-bold text-theme mb-3">
                 {benefit.title}
               </h3>
-              <p className="text-gray-400 text-sm md:text-base leading-relaxed">
+              <p className="text-theme-muted text-sm md:text-base leading-relaxed">
                 {benefit.description}
               </p>
             </div>
@@ -96,17 +96,17 @@ export default function WhyChooseMe() {
 
         {/* CTA Section */}
         <div className="mt-12 md:mt-20 text-center scroll-animate">
-          <div className="glass p-8 md:p-12 rounded-2xl max-w-3xl mx-auto">
-            <h3 className="text-2xl md:text-4xl font-bold text-white mb-4">
+          <div className="glass p-8 md:p-12 rounded-2xl max-w-3xl mx-auto shadow-theme-lg">
+            <h3 className="text-2xl md:text-4xl font-bold text-theme mb-4">
               Ready to Work Together?
             </h3>
-            <p className="text-gray-300 mb-6 md:mb-8 text-sm md:text-lg">
+            <p className="text-theme-secondary mb-6 md:mb-8 text-sm md:text-lg">
               Let&apos;s discuss how I can help streamline your operations and boost productivity
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href="#contact"
-                className="px-6 py-3 md:px-8 md:py-4 bg-white text-black rounded-lg hover:bg-gray-200 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 duration-200 font-semibold text-sm md:text-base"
+                className="px-6 py-3 md:px-8 md:py-4 bg-theme text-[var(--background)] rounded-lg hover:scale-105 transition-all shadow-theme hover:shadow-theme-lg transform duration-200 font-semibold text-sm md:text-base"
               >
                 Get in Touch
               </a>

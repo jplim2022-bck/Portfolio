@@ -13,19 +13,21 @@ export default function ThemeToggle() {
 
   if (!mounted) {
     return (
-      <div className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 p-3 md:p-4 glass rounded-full shadow-lg w-[44px] h-[44px] md:w-[56px] md:h-[56px]" />
+      <div className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 p-3 md:p-4 glass rounded-full shadow-theme-lg w-[44px] h-[44px] md:w-[56px] md:h-[56px]" />
     );
   }
 
   return (
     <button
       onClick={toggleTheme}
-      className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 p-3 md:p-4 glass rounded-full hover:scale-110 transition-all shadow-lg group"
-      aria-label="Toggle theme"
+      className="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 p-3 md:p-4 glass rounded-full hover:scale-110 active:scale-95 transition-all duration-300 shadow-theme-lg group"
+      aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+      title={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
     >
       {theme === "dark" ? (
+        // Sun icon for light mode
         <svg
-          className="w-5 h-5 md:w-6 md:h-6 text-white group-hover:rotate-180 transition-transform duration-500"
+          className="w-5 h-5 md:w-6 md:h-6 text-theme group-hover:rotate-180 transition-transform duration-500"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
@@ -38,8 +40,9 @@ export default function ThemeToggle() {
           />
         </svg>
       ) : (
+        // Moon icon for dark mode
         <svg
-          className="w-5 h-5 md:w-6 md:h-6 text-black group-hover:rotate-180 transition-transform duration-500"
+          className="w-5 h-5 md:w-6 md:h-6 text-theme group-hover:rotate-180 transition-transform duration-500"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
