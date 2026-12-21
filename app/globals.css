@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --background: #0a0b1e;
+  --background: #000000;
   --foreground: #ffffff;
-  --accent: #6366f1;
+  --accent: #ffffff;
 }
 
 body {
@@ -33,21 +33,21 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #0a0b1e;
+  background: #000000;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #6366f1;
+  background: #ffffff;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #4f46e5;
+  background: #cccccc;
 }
 
-/* Gradient text */
+/* Gradient text - now just white */
 .gradient-text {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

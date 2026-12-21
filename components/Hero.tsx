@@ -4,18 +4,18 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center animated-gradient pt-16 md:pt-20 pb-12 md:pb-0 relative overflow-hidden"
+      className="min-h-screen flex items-center justify-center bg-black pt-16 md:pt-20 pb-12 md:pb-0 relative overflow-hidden"
     >
       {/* Decorative elements */}
-      <div className="absolute top-20 right-10 w-72 h-72 bg-indigo-500/20 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-20 left-10 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl"></div>
+      <div className="absolute top-20 right-10 w-72 h-72 bg-white/5 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           {/* Left side - Text content */}
           <div className="space-y-4 md:space-y-8">
             <div className="space-y-2 md:space-y-4">
-              <p className="text-indigo-400 text-xs md:text-sm tracking-widest uppercase font-semibold">
+              <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold">
                 Hi, I&apos;m
               </p>
               <h1 className="text-4xl sm:text-5xl md:text-8xl font-bold text-white leading-tight">
@@ -40,7 +40,7 @@ export default function Hero() {
                 and using digital tools and AI-assisted workflows to support efficiency.
               </p>
               <div className="flex flex-wrap gap-2 pt-2">
-                <span className="px-3 py-1 bg-indigo-500/20 text-indigo-300 rounded-full text-xs font-semibold">
+                <span className="px-3 py-1 bg-white/10 text-gray-300 rounded-full text-xs font-semibold">
                   Remote Ready
                 </span>
                 <span className="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-xs font-semibold">
@@ -57,7 +57,7 @@ export default function Hero() {
           <div className="relative">
             <div className="relative">
               {/* JP Circle */}
-              <div className="w-32 h-32 md:w-48 md:h-48 mx-auto bg-gradient-to-br from-indigo-500 to-purple-600 rounded-full flex items-center justify-center text-white text-4xl md:text-6xl font-bold mb-4 md:mb-8">
+              <div className="w-32 h-32 md:w-48 md:h-48 mx-auto bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white text-4xl md:text-6xl font-bold mb-4 md:mb-8">
                 JP
               </div>
 

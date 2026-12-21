@@ -57,12 +57,12 @@ export default function WhyChooseMe() {
   ];
 
   return (
-    <section className="py-12 md:py-32 bg-gradient-to-b from-[#0a0b1e] to-[#05060f] relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 w-96 h-96 bg-indigo-500/5 rounded-full blur-3xl"></div>
+    <section className="py-12 md:py-32 bg-black relative overflow-hidden">
+      <div className="absolute top-0 left-1/2 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-12 md:mb-20">
-          <p className="text-indigo-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
+          <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             WHY WORK WITH ME
           </p>
           <h2 className="text-3xl md:text-6xl font-bold text-white mb-4 md:mb-6">
@@ -80,7 +80,7 @@ export default function WhyChooseMe() {
               key={index}
               className="glass p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-all duration-300 group"
             >
-              <div className="text-indigo-400 mb-4 group-hover:scale-110 transition-transform">
+              <div className="text-white mb-4 group-hover:scale-110 transition-transform">
                 {benefit.icon}
               </div>
               <h3 className="text-lg md:text-xl font-bold text-white mb-3">
@@ -105,7 +105,7 @@ export default function WhyChooseMe() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href="#contact"
-                className="px-6 py-3 md:px-8 md:py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 duration-200 font-semibold text-sm md:text-base"
+                className="px-6 py-3 md:px-8 md:py-4 bg-white text-black rounded-lg hover:bg-gray-200 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 duration-200 font-semibold text-sm md:text-base"
               >
                 Get in Touch
               </a>

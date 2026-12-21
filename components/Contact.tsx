@@ -26,22 +26,22 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-12 md:py-32 bg-[#0a0b1e] relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl"></div>
+    <section id="contact" className="py-12 md:py-32 bg-black relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid md:grid-cols-2 gap-8 md:gap-16">
           <div className="space-y-6 md:space-y-12">
             <div>
-              <p className="text-indigo-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
+              <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
                 GET IN TOUCH
               </p>
               <h2 className="text-3xl md:text-7xl font-bold text-white mb-4 md:mb-8">
                 Let&apos;s Work
                 <br />
-                <span className="gradient-text">Together</span>
+                <span className="text-gray-300">Together</span>
               </h2>
-              <div className="w-20 h-1 bg-indigo-500"></div>
+              <div className="w-20 h-1 bg-white"></div>
             </div>
 
             <div className="space-y-4 md:space-y-6">
@@ -49,9 +49,9 @@ export default function Contact() {
                 href="mailto:jplim2022@gmail.com"
                 className="flex items-start space-x-3 md:space-x-4 group cursor-pointer"
               >
-                <div className="glass p-2 md:p-3 rounded-lg group-hover:bg-white/10 transition-all">
+                <div className="glass p-2 md:p-3 rounded-lg group-hover:bg-white/10 transition-all border border-white/10">
                   <svg
-                    className="w-5 h-5 md:w-6 md:h-6 text-indigo-400"
+                    className="w-5 h-5 md:w-6 md:h-6 text-white"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -66,7 +66,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white mb-1 text-sm md:text-base">Email</h4>
-                  <p className="text-gray-400 hover:text-indigo-400 transition-colors text-xs md:text-base">
+                  <p className="text-gray-400 hover:text-white transition-colors text-xs md:text-base">
                     jplim2022@gmail.com
                   </p>
                 </div>
@@ -76,9 +76,9 @@ export default function Contact() {
                 href="tel:+639300916443"
                 className="flex items-start space-x-3 md:space-x-4 group cursor-pointer"
               >
-                <div className="glass p-2 md:p-3 rounded-lg group-hover:bg-white/10 transition-all">
+                <div className="glass p-2 md:p-3 rounded-lg group-hover:bg-white/10 transition-all border border-white/10">
                   <svg
-                    className="w-5 h-5 md:w-6 md:h-6 text-indigo-400"
+                    className="w-5 h-5 md:w-6 md:h-6 text-white"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -93,16 +93,16 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-white mb-1 text-sm md:text-base">Phone</h4>
-                  <p className="text-gray-400 hover:text-indigo-400 transition-colors text-xs md:text-base">
+                  <p className="text-gray-400 hover:text-white transition-colors text-xs md:text-base">
                     +63 930 091 6443
                   </p>
                 </div>
               </a>
 
               <div className="flex items-start space-x-3 md:space-x-4">
-                <div className="glass p-2 md:p-3 rounded-lg">
+                <div className="glass p-2 md:p-3 rounded-lg border border-white/10">
                   <svg
-                    className="w-5 h-5 md:w-6 md:h-6 text-indigo-400"
+                    className="w-5 h-5 md:w-6 md:h-6 text-white"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -131,7 +131,7 @@ export default function Contact() {
             <div className="flex space-x-3 md:space-x-4 pt-4 md:pt-8">
               <a
                 href="https://github.com"
-                className="glass p-3 md:p-4 rounded-lg hover:bg-white/10 transition-all group"
+                className="glass p-3 md:p-4 rounded-lg hover:bg-white/10 transition-all group border border-white/10"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -145,7 +145,7 @@ export default function Contact() {
               </a>
               <a
                 href="https://linkedin.com"
-                className="glass p-3 md:p-4 rounded-lg hover:bg-white/10 transition-all group"
+                className="glass p-3 md:p-4 rounded-lg hover:bg-white/10 transition-all group border border-white/10"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -160,7 +160,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="glass p-6 md:p-8 rounded-2xl">
+          <div className="glass p-6 md:p-8 rounded-2xl border border-white/10">
             <form onSubmit={handleSubmit} className="space-y-4 md:space-y-6">
               <div>
                 <label
@@ -176,7 +176,7 @@ export default function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/10 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-white placeholder-gray-500 text-sm md:text-base"
+                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/20 rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-white placeholder-gray-500 text-sm md:text-base"
                   placeholder="Your Name"
                 />
               </div>
@@ -195,7 +195,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/10 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-white placeholder-gray-500 text-sm md:text-base"
+                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/20 rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-white placeholder-gray-500 text-sm md:text-base"
                   placeholder="your.email@example.com"
                 />
               </div>
@@ -214,14 +214,14 @@ export default function Contact() {
                   onChange={handleChange}
                   required
                   rows={4}
-                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/10 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent text-white placeholder-gray-500 resize-none text-sm md:text-base"
+                  className="w-full px-3 py-2 md:px-4 md:py-3 bg-white/5 border border-white/20 rounded-lg focus:ring-2 focus:ring-white focus:border-transparent text-white placeholder-gray-500 resize-none text-sm md:text-base"
                   placeholder="Your message here..."
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full px-6 py-3 md:px-8 md:py-4 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 duration-200 font-semibold uppercase tracking-wide text-sm md:text-base"
+                className="w-full px-6 py-3 md:px-8 md:py-4 bg-white text-black rounded-lg hover:bg-gray-200 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 duration-200 font-semibold uppercase tracking-wide text-sm md:text-base"
               >
                 Send Message
               </button>

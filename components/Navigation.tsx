@@ -34,15 +34,15 @@ export default function Navigation() {
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-gradient-to-r from-indigo-900/95 via-purple-900/95 to-pink-900/95 backdrop-blur-lg shadow-lg shadow-indigo-500/20"
-          : "bg-gradient-to-r from-indigo-600/30 via-purple-600/30 to-pink-600/30 backdrop-blur-sm"
+          ? "bg-black/95 backdrop-blur-lg shadow-lg shadow-white/5"
+          : "bg-black/30 backdrop-blur-sm"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <a
             href="#home"
-            className="text-2xl font-bold text-white hover:text-pink-300 transition-colors tracking-wider z-50"
+            className="text-2xl font-bold text-white hover:text-gray-300 transition-colors tracking-wider z-50"
             onClick={(e) => {
               e.preventDefault();
               handleMobileMenuClick('#home');
@@ -56,7 +56,7 @@ export default function Navigation() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-gray-200 hover:text-pink-300 transition-colors font-medium text-sm tracking-wide uppercase"
+                className="text-gray-200 hover:text-white transition-colors font-medium text-sm tracking-wide uppercase"
               >
                 {link.label}
               </a>
@@ -106,7 +106,7 @@ export default function Navigation() {
             : "max-h-0 opacity-0 overflow-hidden"
         }`}
       >
-        <div className="px-4 pt-2 pb-6 space-y-2 bg-gradient-to-b from-transparent to-indigo-950/50 backdrop-blur-lg">
+        <div className="px-4 pt-2 pb-6 space-y-2 bg-gradient-to-b from-transparent to-black/90 backdrop-blur-lg">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -115,7 +115,7 @@ export default function Navigation() {
                 e.preventDefault();
                 handleMobileMenuClick(link.href);
               }}
-              className="block px-4 py-3 text-gray-200 hover:text-pink-300 hover:bg-white/5 transition-all font-medium text-sm tracking-wide uppercase rounded-lg"
+              className="block px-4 py-3 text-gray-200 hover:text-white hover:bg-white/5 transition-all font-medium text-sm tracking-wide uppercase rounded-lg"
             >
               {link.label}
             </a>

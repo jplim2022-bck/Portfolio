@@ -12,6 +12,15 @@ export default function Projects() {
       featured: true,
     },
     {
+      title: "Wigo Society",
+      description:
+        "Official Car Club Membership & Emergency Information System for Toyota Wigo owners. Features digital member IDs with QR verification, event RSVP with live camera attendance tracking, role-based emergency contact access, and sponsor partnership management.",
+      link: "https://wigo-society.vercel.app/",
+      images: ["/images/wigosociety.jpg"],
+      tags: ["React", "Node.js", "Express", "Supabase", "PostgreSQL", "JWT", "Full-Stack"],
+      featured: true,
+    },
+    {
       title: "Cognitive Assessment App",
       description:
         "A comprehensive web-based cognitive assessment platform designed to evaluate and track cognitive abilities through interactive testing modules, real-time analytics, and detailed performance reports.",
@@ -23,20 +32,20 @@ export default function Projects() {
   ];
 
   return (
-    <section id="projects" className="py-12 md:py-32 bg-[#0a0b1e] relative overflow-hidden">
+    <section id="projects" className="py-12 md:py-32 bg-black relative overflow-hidden">
       {/* Background decorations */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl"></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="mb-8 md:mb-20">
-          <p className="text-indigo-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
+          <p className="text-gray-400 text-xs md:text-sm tracking-widest uppercase font-semibold mb-2 md:mb-4">
             MY WORK
           </p>
           <h2 className="text-3xl md:text-7xl font-bold text-white mb-4 md:mb-8">
             Featured Projects
           </h2>
-          <div className="w-20 h-1 bg-indigo-500"></div>
+          <div className="w-20 h-1 bg-white"></div>
         </div>
 
         <div className="mb-8 md:mb-16 max-w-2xl">
@@ -55,12 +64,12 @@ export default function Projects() {
                 {/* Project Info */}
                 <div className="space-y-3 md:space-y-6">
                   {project.featured && (
-                    <span className="inline-block px-3 py-1 md:px-4 md:py-1 bg-indigo-500/20 text-indigo-400 rounded-full text-xs font-semibold uppercase tracking-wider">
+                    <span className="inline-block px-3 py-1 md:px-4 md:py-1 bg-white/20 text-white rounded-full text-xs font-semibold uppercase tracking-wider">
                       Featured Project
                     </span>
                   )}
                   
-                  <h3 className="text-2xl md:text-4xl font-bold text-white group-hover:text-indigo-400 transition-colors">
+                  <h3 className="text-2xl md:text-4xl font-bold text-white group-hover:text-gray-300 transition-colors">
                     {project.title}
                   </h3>
                   
@@ -109,10 +118,10 @@ export default function Projects() {
                     )}
                   </div>
                 ) : (
-                  <div className="w-full h-48 md:h-64 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 rounded-xl flex items-center justify-center group-hover:from-indigo-500/30 group-hover:to-purple-500/30 transition-all">
+                  <div className="w-full h-48 md:h-64 bg-white/10 rounded-xl flex items-center justify-center group-hover:bg-white/20 transition-all">
                     <div className="text-center">
                       <svg
-                        className="w-12 h-12 md:w-16 md:h-16 text-indigo-400 mx-auto mb-2"
+                        className="w-12 h-12 md:w-16 md:h-16 text-white mx-auto mb-2"
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
@@ -135,7 +144,7 @@ export default function Projects() {
                     href={project.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center space-x-2 text-indigo-400 font-semibold hover:translate-x-2 transition-transform text-sm md:text-base w-fit"
+                    className="flex items-center space-x-2 text-white font-semibold hover:translate-x-2 transition-transform text-sm md:text-base w-fit"
                   >
                     <span>VIEW PROJECT</span>
                     <svg
