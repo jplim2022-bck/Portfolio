@@ -9,9 +9,8 @@ import WhyChooseMe from "@/components/WhyChooseMe";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import Navigation from "@/components/Navigation";
 
-const ThemeToggle = dynamic(() => import("@/components/ThemeToggle"), {
+const Navigation = dynamic(() => import("@/components/Navigation"), {
   ssr: false,
 });
 
@@ -49,7 +48,6 @@ export default function Home() {
       <WhyChooseMe />
       <Contact />
       <Footer />
-      <ThemeToggle />
     </main>
   );
 }
