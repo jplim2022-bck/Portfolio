@@ -3,15 +3,6 @@ import Image from "next/image";
 export default function Projects() {
   const projects = [
     {
-      title: "AI Project",
-      description:
-        "AI-assisted development and automation project showcasing practical applications of AI tools in business operations and workflow optimization.",
-      link: "https://drive.google.com/drive/folders/1i9OO1w9wZsclj-80E2hAPUWzIG2cWcEx?usp=sharing",
-      images: ["/images/ai-project-1.jpg", "/images/ai-project-2.jpg"], // Multiple preview images
-      tags: ["AI Tools", "ChatGPT", "Claude", "Automation", "Development"],
-      featured: true,
-    },
-    {
       title: "Wigo Society",
       description:
         "Official Car Club Membership & Emergency Information System for Toyota Wigo owners. Features digital member IDs with QR verification, event RSVP with live camera attendance tracking, role-based emergency contact access, and sponsor partnership management.",
@@ -27,6 +18,15 @@ export default function Projects() {
       link: "https://cogapp.vercel.app/",
       images: ["/images/cog-project.jpg"],
       tags: ["Next.js", "React", "TypeScript", "Supabase", "Web App"],
+      featured: true,
+    },
+    {
+      title: "AI Project",
+      description:
+        "AI-assisted development and automation project showcasing practical applications of AI tools in business operations and workflow optimization.",
+      link: "https://drive.google.com/drive/folders/1i9OO1w9wZsclj-80E2hAPUWzIG2cWcEx?usp=sharing",
+      images: ["/images/ai-project-1.jpg", "/images/ai-project-2.jpg"], // Multiple preview images
+      tags: ["AI Tools", "ChatGPT", "Claude", "Automation", "Development"],
       featured: true,
     },
   ];
