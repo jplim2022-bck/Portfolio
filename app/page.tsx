@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import dynamic from "next/dynamic";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
 import Skills from "@/components/Skills";
@@ -9,6 +10,10 @@ import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
+
+const ThemeToggle = dynamic(() => import("@/components/ThemeToggle"), {
+  ssr: false,
+});
 
 export default function Home() {
   useEffect(() => {
@@ -44,6 +49,7 @@ export default function Home() {
       <WhyChooseMe />
       <Contact />
       <Footer />
+      <ThemeToggle />
     </main>
   );
 }
