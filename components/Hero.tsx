@@ -56,13 +56,8 @@ export default function Hero() {
           {/* Right side - Image/Illustration area */}
           <div className="relative">
             <div className="relative">
-              {/* JP Circle */}
-              <div className="w-32 h-32 md:w-48 md:h-48 mx-auto bg-gradient-to-br from-gray-700 to-gray-900 rounded-full flex items-center justify-center text-white text-4xl md:text-6xl font-bold mb-4 md:mb-8">
-                JP
-              </div>
-
               {/* Action cards */}
-              <div className="mt-4 md:mt-8 space-y-2 md:space-y-3 max-w-sm mx-auto">
+              <div className="space-y-2 md:space-y-3 max-w-sm mx-auto">
                 <a
                   href="#skills"
                   className="glass px-4 py-2.5 md:px-6 md:py-3 rounded-lg md:rounded-xl flex items-center justify-between hover:bg-white/10 transition-all group w-full block"
