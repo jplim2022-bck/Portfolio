@@ -33,6 +33,39 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+  
+  /* Theme-aware utilities */
+  .bg-theme {
+    background-color: var(--background);
+  }
+  
+  .text-theme {
+    color: var(--foreground);
+  }
+  
+  .text-theme-muted {
+    color: rgb(156 163 175); /* gray-400 */
+  }
+  
+  [data-theme="light"] .text-theme-muted {
+    color: rgb(75 85 99); /* gray-600 */
+  }
+  
+  .text-theme-secondary {
+    color: rgb(209 213 219); /* gray-300 */
+  }
+  
+  [data-theme="light"] .text-theme-secondary {
+    color: rgb(55 65 81); /* gray-700 */
+  }
+  
+  .bg-theme-glow {
+    background-color: var(--glow);
+  }
+  
+  .border-theme {
+    border-color: var(--glass-border);
+  }
 }
 
 /* Smooth scrolling */
